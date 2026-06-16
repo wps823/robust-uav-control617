@@ -1,0 +1,54 @@
+﻿[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robust-uav-control"
+version = "0.1.0"
+description = "Data-driven robust control for UAVs using QMI, BMI, LMI/SDP techniques"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Research Team"},
+]
+keywords = ["robust control", "UAV", "data-driven", "LMI", "SDP", "QMI", "BMI"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "cvxpy>=1.3.0",
+    "matplotlib>=3.7.0",
+    "streamlit>=1.28.0",
+    "pillow>=10.0.0",
+    "plotly>=5.15.0",
+    "pandas>=2.0.0",
+    "control>=0.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "jupyter>=1.0.0",
+    "black>=23.0",
+    "flake8>=6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/robust-uav-control"
+Repository = "https://github.com/yourusername/robust-uav-control"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

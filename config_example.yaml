@@ -1,0 +1,26 @@
+﻿# Configuration file for Robust UAV Control
+system:
+  dt: 0.1
+  mass: 1.0
+  state_dim: 4
+  input_dim: 2
+
+uncertainty:
+  delta_a: 0.05
+  delta_b: 0.04
+  noise_bound: 0.05
+
+controller:
+  method: lqr
+  q_weight: 1.0
+  r_weight: 0.1
+
+simulation:
+  horizon: 100
+  noise_std: 0.02
+  seed: 42
+
+bmi:
+  max_iter: 20
+  tol: 1.0e-4
+  n_samples: 50
